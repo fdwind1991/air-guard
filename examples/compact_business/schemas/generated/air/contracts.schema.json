@@ -1,0 +1,87 @@
+{
+  "$defs": {
+    "Customer": {
+      "additionalProperties": false,
+      "properties": {
+        "email": {
+          "format": "email",
+          "type": "string",
+          "x-air-constraints": []
+        },
+        "id": {
+          "format": "uuid",
+          "type": "string",
+          "x-air-constraints": []
+        },
+        "status": {
+          "$ref": "#/$defs/CustomerStatus",
+          "x-air-constraints": []
+        }
+      },
+      "required": [
+        "email",
+        "id",
+        "status"
+      ],
+      "type": "object",
+      "x-air-contract-id": "business.v1.Customer"
+    },
+    "CustomerStatus": {
+      "enum": [
+        "blocked",
+        "premium",
+        "standard"
+      ],
+      "type": "string",
+      "x-air-contract-id": "business.v1.CustomerStatus"
+    },
+    "Discount": {
+      "additionalProperties": false,
+      "properties": {
+        "amount": {
+          "type": "number",
+          "x-air-constraints": [
+            "value >= 0"
+          ]
+        }
+      },
+      "required": [
+        "amount"
+      ],
+      "type": "object",
+      "x-air-contract-id": "business.v1.Discount"
+    },
+    "Order": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "type": "string",
+          "x-air-constraints": []
+        },
+        "total": {
+          "type": "number",
+          "x-air-constraints": [
+            "value >= 0"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "total"
+      ],
+      "type": "object",
+      "x-air-contract-id": "business.v1.Order"
+    }
+  },
+  "$id": "https://air-guard.local/contracts.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIR Guard Contracts",
+  "x-air": {
+    "air_version": "0.1.0",
+    "generated_by": "AIR Guard. Do not edit manually.",
+    "generator": "air-target-json-schema",
+    "graph_hash": "sha256:2667d4c0ceb81b3773312b6b161518cc87b990b155aadad7f6cb1fc1d6755fd7",
+    "source_hash": "sha256:1f547143dd4b93f6f8b430e2e7276f6aa07d233c2d02148c66aa6c3da4e94303"
+  }
+}

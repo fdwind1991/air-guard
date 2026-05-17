@@ -1,0 +1,1 @@
+"""TypeScript AIR target."""

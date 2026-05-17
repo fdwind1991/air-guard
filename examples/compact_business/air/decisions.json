@@ -1,0 +1,16 @@
+{
+  "accepted_similar_contracts": [],
+  "breaking_change_approvals": [],
+  "business_decisions": [
+    {
+      "id": "DEC-0001",
+      "reason": "Approved generic example business rule.",
+      "related_contracts": [
+        "business.v1.calculate_discount"
+      ],
+      "status": "accepted",
+      "summary": "Premium examples may return a positive discount while standard examples may return zero."
+    }
+  ],
+  "rejected_candidates": []
+}

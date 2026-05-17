@@ -1,0 +1,55 @@
+[project]
+name = "generic-business-app"
+air_version = "0.1.0"
+
+[source]
+contracts = "air/contracts.air"
+
+[targets.typescript]
+enabled = true
+out = "src/generated/air_ts"
+
+[targets.react]
+enabled = true
+out = "src/generated/air_react"
+
+[targets.python]
+enabled = true
+out = "src/generated/air_py"
+tests = "tests/generated/air_py"
+
+[targets.php]
+enabled = true
+out = "src/generated/air_php"
+
+[targets.sql]
+enabled = true
+out = "database/generated/air"
+dialect = "postgres"
+
+[targets.swift]
+enabled = true
+out = "ios/generated/air"
+
+[targets.json_schema]
+enabled = true
+out = "schemas/generated/air"
+
+[checks]
+require_examples = true
+require_effects = true
+require_ensures = true
+forbid_exact_duplicate_contracts = true
+
+[governance]
+require_agent_policy = true
+block_uncontracted_business_logic = true
+block_similar_contracts = false
+similarity_threshold = 0.78
+require_decision_for_breaking_changes = true
+require_decision_for_candidates = true
+
+[governance.business_logic]
+paths = ["src", "app", "lib", "database", "ios"]
+exclude = ["src/generated/**", "database/generated/**", "ios/generated/**", "build/**", "node_modules/**", ".venv/**"]
+require_contract_markers = true

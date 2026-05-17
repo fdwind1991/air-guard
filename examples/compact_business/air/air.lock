@@ -1,0 +1,88 @@
+{
+  "air_version": "0.1.0",
+  "graph_hash": "sha256:2667d4c0ceb81b3773312b6b161518cc87b990b155aadad7f6cb1fc1d6755fd7",
+  "graph_schema_version": "0.1",
+  "source_hash": "sha256:1f547143dd4b93f6f8b430e2e7276f6aa07d233c2d02148c66aa6c3da4e94303",
+  "sources": [
+    {
+      "path": "air/contracts.air",
+      "source_hash": "sha256:1f547143dd4b93f6f8b430e2e7276f6aa07d233c2d02148c66aa6c3da4e94303"
+    }
+  ],
+  "targets": [
+    {
+      "files": [
+        {
+          "hash": "sha256:18dcac924009840734bc620d2b88fe9021c17806e19aab209af1197acf268ef0",
+          "path": "schemas/generated/air/contracts.schema.json"
+        }
+      ],
+      "name": "json_schema",
+      "out": "schemas/generated/air"
+    },
+    {
+      "files": [
+        {
+          "hash": "sha256:b7605dd41072c551c2bc4b18fc2392ab8919ea2b478e891673d0438363e8f3e5",
+          "path": "src/generated/air_php/Contracts.php"
+        }
+      ],
+      "name": "php",
+      "out": "src/generated/air_php"
+    },
+    {
+      "files": [
+        {
+          "hash": "sha256:fb38bcdd2e72619369a35811e1ae92bac3e0875f66c228d216f595434d6db2b9",
+          "path": "src/generated/air_py/contracts.py"
+        },
+        {
+          "hash": "sha256:589065031fe9bb4770fa033a8b6768924d87560fbc32b0dab6598ba618b5a960",
+          "path": "tests/generated/air_py/test_contracts.py"
+        }
+      ],
+      "name": "python",
+      "out": "src/generated/air_py"
+    },
+    {
+      "files": [
+        {
+          "hash": "sha256:077378c591efd8bacc4e40a15231b8fa666ab557137bdd9513c0d96c25b7bf1f",
+          "path": "src/generated/air_react/contracts.forms.ts"
+        }
+      ],
+      "name": "react",
+      "out": "src/generated/air_react"
+    },
+    {
+      "files": [
+        {
+          "hash": "sha256:5704a3fb8c9773a2522e2cf21afe9209caa6be4548cd619fa4777b25fee45dd9",
+          "path": "database/generated/air/contracts.sql"
+        }
+      ],
+      "name": "sql",
+      "out": "database/generated/air"
+    },
+    {
+      "files": [
+        {
+          "hash": "sha256:bdd80416e7ef65e8fcdce8bb8b2402577b5e2998ee671b633f6091573a8fd6ea",
+          "path": "ios/generated/air/Contracts.swift"
+        }
+      ],
+      "name": "swift",
+      "out": "ios/generated/air"
+    },
+    {
+      "files": [
+        {
+          "hash": "sha256:137a5e6cb5bb3c728aa107084de81125913024cfd62d3e41ac058b2c1ca342b7",
+          "path": "src/generated/air_ts/contracts.ts"
+        }
+      ],
+      "name": "typescript",
+      "out": "src/generated/air_ts"
+    }
+  ]
+}
